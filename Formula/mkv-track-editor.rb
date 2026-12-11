@@ -3,7 +3,7 @@
 class MkvTrackEditor < Formula
   desc "Edit MKV tracks with profiles and Radarr/Sonarr-compatible naming"
   homepage "https://github.com/bugsbunny-25/homebrew-tap"
-  version "0.2.2"
+  version "0.3.0"
   license "MIT"
 
   # Linked: fontconfig. Loaded at runtime: D-Bus (the file dialogs talk to
@@ -28,12 +28,12 @@ class MkvTrackEditor < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/bugsbunny-25/homebrew-tap/releases/download/mkv-track-editor-v0.2.2/mkv-track-editor-0.2.2-linux-x86_64.tar.gz"
-      sha256 "ad802bd6de20a8a0b10399b54ae1af69332bd2a95619608f6e6db149e108dcf6"
+      url "https://github.com/bugsbunny-25/homebrew-tap/releases/download/mkv-track-editor-v0.3.0/mkv-track-editor-0.3.0-linux-x86_64.tar.gz"
+      sha256 "2466211df1f245b75f7ee31c52761678d0ccddd049bd02ed6f9d8e2b8f2f4bdb"
     end
     on_arm do
-      url "https://github.com/bugsbunny-25/homebrew-tap/releases/download/mkv-track-editor-v0.2.2/mkv-track-editor-0.2.2-linux-arm64.tar.gz"
-      sha256 "ae8dfcbcf8df789b0945a25c0454789b02540a5100e2dafb1378312f6ccb3179"
+      url "https://github.com/bugsbunny-25/homebrew-tap/releases/download/mkv-track-editor-v0.3.0/mkv-track-editor-0.3.0-linux-arm64.tar.gz"
+      sha256 "1ace0c9bdf3773e8c038eced2ef2959207698ad4c09dca83262278fabf16eb43"
     end
   end
 
