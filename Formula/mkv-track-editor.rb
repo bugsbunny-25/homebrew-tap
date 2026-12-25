@@ -3,14 +3,14 @@
 class MkvTrackEditor < Formula
   desc "Edit MKV tracks with profiles and Radarr/Sonarr-compatible naming"
   homepage "https://github.com/bugsbunny-25/homebrew-tap"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   # Linked: fontconfig. Loaded at runtime: D-Bus (the file dialogs talk to
   # xdg-desktop-portal through it) and the windowing/GL stack: X11/XCB,
   # xkbcommon, Wayland and EGL/GL (Mesa). mkvtoolnix and media-info: the app
   # shells out to mkvmerge/mkvpropedit and mediainfo for every analysis and
-  # edit. On macOS the cask installs the app instead:
+  # edit; sevenzip: for MKV files inside archives. On macOS the cask installs the app instead:
   #   brew install --cask mkv-track-editor
   depends_on "dbus"
   depends_on "fontconfig"
@@ -24,16 +24,17 @@ class MkvTrackEditor < Formula
   depends_on "media-info"
   depends_on "mesa"
   depends_on "mkvtoolnix"
+  depends_on "sevenzip"
   depends_on "wayland"
 
   on_linux do
     on_intel do
-      url "https://github.com/bugsbunny-25/homebrew-tap/releases/download/mkv-track-editor-v0.3.0/mkv-track-editor-0.3.0-linux-x86_64.tar.gz"
-      sha256 "2466211df1f245b75f7ee31c52761678d0ccddd049bd02ed6f9d8e2b8f2f4bdb"
+      url "https://github.com/bugsbunny-25/homebrew-tap/releases/download/mkv-track-editor-v0.4.0/mkv-track-editor-0.4.0-linux-x86_64.tar.gz"
+      sha256 "031af6d5cf113ed0bd62c01e6131d5d8c716552847dd38294ce78aebafd192ad"
     end
     on_arm do
-      url "https://github.com/bugsbunny-25/homebrew-tap/releases/download/mkv-track-editor-v0.3.0/mkv-track-editor-0.3.0-linux-arm64.tar.gz"
-      sha256 "1ace0c9bdf3773e8c038eced2ef2959207698ad4c09dca83262278fabf16eb43"
+      url "https://github.com/bugsbunny-25/homebrew-tap/releases/download/mkv-track-editor-v0.4.0/mkv-track-editor-0.4.0-linux-arm64.tar.gz"
+      sha256 "2c1c12e51f722335af090e5a0a11c607e4abfe8b2c446c28d7898b44572f8d1f"
     end
   end
 
